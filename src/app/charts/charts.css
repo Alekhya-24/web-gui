@@ -1,0 +1,23 @@
+.chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;        /* space between charts */
+  margin-top: 20px;
+}
+
+canvas {
+  border: 1px solid #ccc;
+}
+
+.tooltip {
+  position: absolute;
+  background: black;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  display: none;
+  pointer-events: none;
+  z-index: 1000;
+}
