@@ -9,7 +9,6 @@ import { Component, ViewChild, ElementRef, AfterViewInit } from '@angular/core';
 
 export class ChartsComponent implements AfterViewInit {
 
-
     @ViewChild('barCanvas') barCanvas!: ElementRef<HTMLCanvasElement>;
     @ViewChild('lineCanvas') lineCanvas!: ElementRef<HTMLCanvasElement>;
 
